@@ -19,7 +19,7 @@
   "dependencies": {
     "@ai-sdk/anthropic": "3.0.143",
     "@ai-sdk/openai": "3.0.144",
-    "@ai-sdk/openai-compatible": "2.0.94",
+    "@ai-sdk/openai-compatible": "3.0.96",
     "@base-ui/react": "1.9.0",
     "@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
     "@mozilla/readability": "0.6.0",
