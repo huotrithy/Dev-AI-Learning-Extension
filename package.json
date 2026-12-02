@@ -23,7 +23,7 @@
     "@base-ui/react": "1.9.0",
     "@fontsource-variable/atkinson-hyperlegible-next": "5.3.0",
     "@mozilla/readability": "0.6.0",
-    "ai": "6.0.333",
+    "ai": "7.0.184",
     "class-variance-authority": "0.7.1",
     "cn": "0.5.2",
     "dexie": "4.4.7",
